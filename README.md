@@ -1,2 +1,1 @@
-# IPEO_projet
-IPEO project, Reconstructing cloud gaps in satellite ocean color with multi-source deep learning
+# Reconstructing Cloud Gaps in Satellite Ocean Color (ENV-540)
